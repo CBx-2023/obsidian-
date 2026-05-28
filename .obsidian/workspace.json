@@ -1,0 +1,244 @@
+{
+  "main": {
+    "id": "eb752d49f109b26f",
+    "type": "split",
+    "children": [
+      {
+        "id": "8fe9210441037c1f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "93e35eba9ebdf898",
+            "type": "leaf",
+            "state": {
+              "type": "drawio-diagram",
+              "state": {
+                "file": "Agent概念与开发框架/Langchain框架note/langgraph-memory-flow.drawio"
+              },
+              "icon": "workflow",
+              "title": "langgraph-memory-flow"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9786271b7e38b2ec",
+    "type": "split",
+    "children": [
+      {
+        "id": "c59f15cc21887364",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ea163261462fa7dc",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "bf1f8a2c83a0e4a7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          },
+          {
+            "id": "0ef6ee76158ee888",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "8e3a01e850831eb6",
+            "type": "leaf",
+            "state": {
+              "type": "mk-path-view",
+              "state": {},
+              "icon": "layout-grid",
+              "title": "Navigator"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 447.5
+  },
+  "right": {
+    "id": "c92107351ce5c290",
+    "type": "split",
+    "children": [
+      {
+        "id": "6a5d7d06fa25629b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5cf07e3bc3413df5",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Agent工程实践/Codex/Codex从入门到精通.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Codex从入门到精通 的反向链接列表"
+            }
+          },
+          {
+            "id": "d562e717afe705a3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Agent工程实践/Codex/Codex从入门到精通.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Codex从入门到精通 的出链列表"
+            }
+          },
+          {
+            "id": "d656af79870fb4a0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "bdfbe227645ae5e2",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "4068becb89fbdd40",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Agent工程实践/Codex/Codex从入门到精通.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Codex从入门到精通 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obdrawio:New diagram": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "93e35eba9ebdf898",
+  "lastOpenFiles": [
+    "Agent概念与开发框架/Langchain框架note/Langchain.md",
+    "Agent概念与开发框架/Langchain框架note/invoke.md",
+    "Agent概念与开发框架/Langchain框架note/Langchain框架note.md",
+    "Harness/README/初识Harness.md",
+    "Harness/README/README.md",
+    "Agent工程实践/Agent工程实践.md",
+    "Agent概念与开发框架/Langchain框架note/langgraph-memory-flow.drawio",
+    "Agent概念与开发框架/Langchain框架note/langgraph-memory-flow.drawio.svg",
+    "Agent概念与开发框架/Langchain框架note/agent-checkpointer-config-relationship.drawio",
+    "Agent概念与开发框架/Langchain框架note/有限的上下文长度.md",
+    "Agent概念与开发框架/Langchain框架note/langgraph-memory-flow.drawio.md",
+    "Pasted image 20260525230325.png",
+    "Agent工程实践/agent-checkpointer-config-relationship.drawio",
+    "Agent工程实践/agent-checkpointer-config-relationship.drawio.svg",
+    "Pasted image 20260525221157.png",
+    "Pasted image 20260525221119.png",
+    "Harness/README",
+    "Harness/Harness.md",
+    "Agent概念与开发框架/Langchain框架note/rag-note/解锁RAG/解锁RAG.md",
+    "Agent概念与开发框架/Langchain框架note/rag-note/解锁RAG/RAG概念简介.md",
+    "Agent概念与开发框架/Langchain框架note/rag-note/解锁RAG/跑通demo.md",
+    "Agent概念与开发框架/Langchain框架note/rag-note/rag-note.md",
+    "Harness/CodeXCLI/codex/codex.md",
+    "Harness/CodeXCLI/CodeXCLI.md",
+    "Agent概念与开发框架/Langchain框架note/rag-note/解锁RAG",
+    "Agent概念与开发框架/agent组成.md",
+    "Harness/CodeXCLI/codex/AGENTS.md",
+    "Harness/CodeXCLI/codex/third_party/v8/libcxx_config/__config_site",
+    "Harness/CodeXCLI/codex/third_party/v8/libcxx_config/BUILD.bazel",
+    "Harness/CodeXCLI/codex/third_party/v8/libcxx_config/__assertion_handler",
+    "Harness/CodeXCLI/codex/third_party/wezterm/LICENSE",
+    "Harness/CodeXCLI/codex/third_party/v8/rusty_v8_147_4_0.sha256",
+    "Harness/CodeXCLI/codex/third_party/v8/README.md",
+    "Harness/CodeXCLI/codex/sdk/python/examples/README.md",
+    "Harness/CodeXCLI/codex/sdk/python/docs/getting-started.md",
+    "Harness/CodeXCLI/codex/sdk/python/docs/faq.md",
+    "Harness/CodeXCLI/codex/sdk/python/docs/api-reference.md",
+    "Harness/CodeXCLI/codex/sdk/python-runtime/README.md",
+    "Harness/CodeXCLI/codex/sdk/typescript/README.md",
+    "Harness/CodeXCLI/codex/sdk/python/README.md",
+    "Harness/CodeXCLI/codex/codex-rs/vendor/bubblewrap/bubblewrap.jpg",
+    "Harness/CodeXCLI/codex/codex-rs/skills/src/assets/samples/skill-installer/assets/skill-installer.png",
+    "Harness/CodeXCLI/codex/codex-rs/skills/src/assets/samples/skill-installer/assets/skill-installer-small.svg",
+    "Harness/CodeXCLI/codex/codex-rs/skills/src/assets/samples/skill-creator/assets/skill-creator.png",
+    "Harness/CodeXCLI/codex/codex-rs/skills/src/assets/samples/skill-creator/assets/skill-creator-small.svg"
+  ]
+}
